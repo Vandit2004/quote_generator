@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-family: "Playfair",serif;
+    /* position: relative; */
+    width: 100%;
+    height:100%;
+    background-color: #bbc6fa;
+}
+.quote-box{
+    text-align: center;
+    background-color: white;
+    width: 700px;
+    padding: 20px;
+    position: absolute;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px 0px black; 
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+}
+.quote-box h1{
+    position: relative;
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+.quote-box h1::after{
+    content: "";
+    position: absolute;
+    width: 75px;
+    height: 3px;
+    border-radius: 3px;
+    background-color: rgb(17, 98, 136);
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+}
+.quote-box blockquote{
+    font-size: 25px;
+    min-height: 115px;
+}
+.quote-box blockquote::before , .quote-box blockquote::after{
+    content: '"';
+}
+.quote-box span{
+    display: block;
+    margin-top: 10px;
+    position: relative;
+    float: right;
+}
+.quote-box span::before{
+    content: '';
+    background-color: rgb(16, 84, 157);
+    width: 20px;
+    top: 50%;
+    height: 2px;
+    position: absolute;
+    left: -30px;
+}
+.quote-box div{
+    width: 100%;
+    margin-top: 40px;
+    gap: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quote-box button{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 30px;
+    padding: 20px;
+    background-color: rgb(35, 114, 210);
+}
